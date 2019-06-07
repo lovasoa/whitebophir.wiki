@@ -1,0 +1,1 @@
+This is a collection of screenshots from [/boards/anonymous](https://wbo.openode.io/boards/anonymous)
