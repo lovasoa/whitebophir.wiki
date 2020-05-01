@@ -2,7 +2,7 @@ WBO is served at the domain root. If you want to serve it at a different locatio
 
 ### Apache
 
-First, you'll need to enable the following apache modules : 
+First, you'll need to enable some apache modules : 
 
 ```bash
 sudo a2enmod rewrite proxy proxy_wstunnel
