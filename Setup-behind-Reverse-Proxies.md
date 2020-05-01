@@ -1,17 +1,27 @@
-WBO is served at the domain root. If you want to serve it at a different location you can do so by using a reverse proxy. Below are two example configurations for nginx and Apache, assuming you run wbo on `localhost` at the default port 5001 and want to expose it at `/wbo`.
+WBO is served at the domain root. If you want to serve it at a different location you can do so by using a reverse proxy. Below are two example configurations for nginx and Apache, assuming you run wbo on `localhost` on port 5001 and want to expose it at `/wbo`.
 
 ### Apache
+
+First, you'll need to enable the following apache modules : 
+
+```bash
+sudo a2enmod rewrite proxy proxy_wstunnel
 ```
-RedirectMatch ^/wbo$ /wbo/
 
+Then add the following to your apache configuration, in 
+`/etc/apache2/sites-enabled/yoursite.conf` :
+
+```apache
 <Proxy http://localhost:5001>
-    Allow from all 
+	Allow from all
 </Proxy>
-
+RedirectMatch ^/wbo$ /wbo/
+RewriteEngine On
+RewriteCond %{HTTP:Connection} Upgrade [NC]
+RewriteCond %{HTTP:Upgrade} websocket [NC]
+RewriteRule /wbo/(.*) ws://localhost:5001/$1  [P,L]
 ProxyPass /wbo/ http://localhost:5001/
 ProxyPassReverse /wbo/ http://localhost:5001/
-ProxyPass /socket.io/ http://localhost:5001/socket.io/
-ProxyPassReverse /socket.io/ http://localhost:5001/socket.io/
 ```
 
 ### Nginx
