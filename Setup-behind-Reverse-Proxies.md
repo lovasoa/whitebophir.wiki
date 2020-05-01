@@ -44,12 +44,12 @@ Add this to your **nginx.conf** in the server block you want to use.
                 include proxy_headers.conf;
         
                 rewrite ^/wbo/(.*) /$1 break;
-                proxy_pass      http://192.168.0.191:5001/$1;
+                proxy_pass      http://localhost:5001/$1;
         }
 
         location /wbo/socket.io {
                 include proxy_headers.conf;
         
-                proxy_pass      http://192.168.0.191:5001/socket.io;
+                proxy_pass      http://localhost:5001/socket.io;
         }
 ```
