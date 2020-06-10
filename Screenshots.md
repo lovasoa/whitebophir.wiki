@@ -6,6 +6,7 @@ This is a collection of screenshots from [/boards/anonymous](https://wbo.openode
 <img width="916" alt="image" src="https://user-images.githubusercontent.com/552629/59885574-06e02b80-93bc-11e9-9150-0670a1c5d4f3.png">
 <img width="1153" alt="image" src="https://user-images.githubusercontent.com/552629/60328252-31b71a80-998e-11e9-87ce-6458a4ce2b1a.png">
 [![triangles rectangles géométrie WBO](https://user-images.githubusercontent.com/552629/81401036-b9cd8b00-912e-11ea-8f60-38bef74dc425.png)](https://wbo.ophir.dev/boards/4tX41CvRPnUsnqgN5ISIwjU1A-XtII3ac0hemFSNmNc-#0,0,0.7)
+![WBO running on windows 2000](https://user-images.githubusercontent.com/552629/84290922-a99d3700-ab44-11ea-8a68-84d0063c4a04.png)
 
 ## Old screenshots
 
