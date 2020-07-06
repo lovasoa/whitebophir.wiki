@@ -15,3 +15,4 @@ If you feel like contributing to this collaborative project, you can translate W
 8. Once you are done, click *Propose changes* at the bottom of the page <img width="1258" alt="image" src="https://user-images.githubusercontent.com/552629/86620101-0bbe5000-bfbc-11ea-9d51-a00ed3e14d29.png">
 9.  Click *Create Pull Request* <img width="1254" alt="image" src="https://user-images.githubusercontent.com/552629/86620202-39a39480-bfbc-11ea-8c55-aba33d255808.png"> 
 10. Click *Create Pull Request* again <img width="952" alt="image" src="https://user-images.githubusercontent.com/552629/86620534-c64e5280-bfbc-11ea-9336-7a7c3345a44f.png">
+11. Once your pull request is created, a maintainer will review it, and if everything is okay, it will be merged into WBO and deployed to https://wbo.ophir.dev/
