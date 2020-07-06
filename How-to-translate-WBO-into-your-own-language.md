@@ -10,3 +10,5 @@ If you feel like contributing to this collaborative project, you can translate W
 3. Click the small pencil icon on top of the file <img width="1285" alt="image" src="https://user-images.githubusercontent.com/552629/86618994-17a91280-bfba-11ea-8d22-8ae4998e8aba.png">
 4. Select the text starting with `"en" : {` and ending with `},`  <img width="1328" alt="image" src="https://user-images.githubusercontent.com/552629/86619181-648ce900-bfba-11ea-81e6-83cc6721c300.png">
 5. Copy-Paste it after the comma <img width="1308" alt="image" src="https://user-images.githubusercontent.com/552629/86619325-a1f17680-bfba-11ea-9d7d-ef5bc50a0461.png">
+6. Replace `en` with your [language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+7. Translate messages in quotes on the right of the colon on each line. If your message itself contains quotes, replace them with `\"`. If a message contains tags like `<tag>text</tag>`, translate the `text` inside the tag, but not the name of the `tag` itself. <img width="1310" alt="image" src="https://user-images.githubusercontent.com/552629/86619623-3eb41400-bfbb-11ea-9d7f-26fc5946c58d.png">    
