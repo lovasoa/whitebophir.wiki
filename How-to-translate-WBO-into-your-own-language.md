@@ -12,3 +12,5 @@ If you feel like contributing to this collaborative project, you can translate W
 5. Copy-Paste it after the comma <img width="1308" alt="image" src="https://user-images.githubusercontent.com/552629/86619325-a1f17680-bfba-11ea-9d7d-ef5bc50a0461.png">
 6. Replace `en` with your [language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 7. Translate messages in quotes on the right of the colon on each line. If your message itself contains quotes, replace them with `\"`. If a message contains tags like `<tag>text</tag>`, translate the `text` inside the tag, but not the name of the `tag` itself. <img width="1310" alt="image" src="https://user-images.githubusercontent.com/552629/86619623-3eb41400-bfbb-11ea-9d7f-26fc5946c58d.png">    
+8. Once you are done, click *Propose changes* at the bottom of the page <img width="1258" alt="image" src="https://user-images.githubusercontent.com/552629/86620101-0bbe5000-bfbc-11ea-9d51-a00ed3e14d29.png">
+9.  Click *Create Pull Request* <img width="1254" alt="image" src="https://user-images.githubusercontent.com/552629/86620202-39a39480-bfbc-11ea-8c55-aba33d255808.png"> 
