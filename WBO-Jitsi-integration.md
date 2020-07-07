@@ -17,6 +17,57 @@ And on your WBO host (for nginx) you need to set:
 ```nginx
 rewrite /d/(.*) /boards/$1 break;
 ```
+## Reverse Proxy (NGINX) with WBO Docker Container
+
+Save the following config snippet to a 'drawing.conf' or some name you like (in /etc/nginx/conf.d) or somewhere else. Take attention that you have to replace the port number.
+
+```
+# Drawing with WBO
+    
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_buffering off;
+    proxy_set_header       Host $host;
+    proxy_http_version  1.1;
+
+    location ~ /tools/(.*) {
+	rewrite ^/d/(.*) /$1 break;
+	proxy_pass http://localhost:8042;
+    }
+
+    location ~ /d/(.*)/ {
+        rewrite ^/d/(.*) /socket.io/$1 break;
+        proxy_pass http://localhost:8042;
+    	proxy_set_header    Upgrade $http_upgrade;
+        proxy_set_header    Connection "upgrade";
+    }
+    
+    location ~ /d {
+	rewrite ^/d/(.*) /boards/$1 break;
+	proxy_pass http://localhost:8042;
+    }
+
+    location = /socket.io/socket.io.js {
+	proxy_pass http://localhost:8042/socket.io/socket.io.js;
+    }
+
+    location = /board.css {
+	proxy_pass http://localhost:8042;
+    }
+
+    location ^~ /js/ {
+	proxy_pass http://localhost:8042;
+    }
+
+    location = /polyfill.min.js {
+	proxy_pass http://localhost:8042;
+    }
+```
+
+Include it in your Jitsi Nginx Reverse Proxy config (not at the bottom, but after the first rules from jitsi (for example after BOSH, config.js or XMPP-Websockets location directives)
+
+```
+include /etc/nginx/conf.d/drawing.conf
+```
 
 ## Screenshots
 
