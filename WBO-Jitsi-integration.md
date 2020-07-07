@@ -21,7 +21,7 @@ rewrite /d/(.*) /boards/$1 break;
 
 Save the following config snippet to a 'drawing.conf' or some name you like (in /etc/nginx/conf.d) or somewhere else. Take attention that you have to replace the port number.
 
-```
+```nginx
 # Drawing with WBO
     
     proxy_set_header X-Forwarded-For $remote_addr;
@@ -65,7 +65,7 @@ Save the following config snippet to a 'drawing.conf' or some name you like (in 
 
 Include it in your Jitsi Nginx Reverse Proxy config (not at the bottom, but after the first rules from jitsi (for example after BOSH, config.js or XMPP-Websockets location directives)
 
-```
+```nginx
 include /etc/nginx/conf.d/drawing.conf
 ```
 
