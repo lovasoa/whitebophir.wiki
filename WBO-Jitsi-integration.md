@@ -4,17 +4,17 @@ You can setup your [Jitsi Meet](https://meet.jit.si/) instance to be able to use
 For more information on how to do so, see [jitsi/jitsi-meet#5295](https://github.com/jitsi/jitsi-meet/issues/5295).
 
 ## Setup
-This setup is based on the normal etherpad integration of [Jitsi](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example). So it also needs Etherpad to be installed and the plugin ep_draw added to etherpad but instead of running a ep_draw container we run WBO as the ep_draw backend.
+This setup is based on the normal [etherpad integration of Jitsi](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example). So it also needs Etherpad to be installed and the plugin ep_draw added to etherpad but instead of running a ep_draw container we run WBO as the ep_draw backend.
 
-After installing the ep_draw plugin add this to your etherpad configuration
-```
+After installing the ep_draw plugin add this to your etherpad configuration (`settings.json`)
+```json
     "ep_draw":{
         "host": "wbo_host.tld"
     }
 ```
 
 And on your WBO host (for nginx) you need to set:
-```
+```nginx
 rewrite /d/(.*) /boards/$1 break;
 ```
 
