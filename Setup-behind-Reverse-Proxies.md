@@ -5,7 +5,7 @@ WBO is served at the domain root. If you want to serve it at a different locatio
 First, you'll need to enable some apache modules : 
 
 ```bash
-sudo a2enmod rewrite proxy proxy_wstunnel
+sudo a2enmod rewrite proxy proxy_wstunnel proxy_http
 ```
 
 Then add the following to your apache configuration, in 
