@@ -44,7 +44,7 @@ Add this to your **nginx.conf** in the server block you want to use.
                 include proxy_headers.conf;
         
                 rewrite ^/wbo/(.*) /$1 break;
-                proxy_pass      http://localhost:5001/$1;
+                proxy_pass      http://localhost:5001/;
         }
 
         location /wbo/socket.io {
