@@ -4,7 +4,7 @@ You can setup your [Jitsi Meet](https://meet.jit.si/) instance to be able to use
 For more information on how to do so, see [jitsi/jitsi-meet#5295](https://github.com/jitsi/jitsi-meet/issues/5295).
 
 ## Setup
-This setup is based on the normal [etherpad integration of Jitsi](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example). It needs Etherpad to be installed and the plugin ep_whiteboard to be enabled through the web UI or by running npm install ep_whiteboard in your etherpad-lite program folder.
+This setup is based on the normal [etherpad integration of Jitsi](https://github.com/jitsi/jitsi-meet/wiki/Etherpad-addition-example). It needs Etherpad to be installed and the plugin ep_whiteboard to be enabled through the web UI or by running `npm install ep_whiteboard` in your etherpad-lite program folder.
 
 After installing the ep_whiteboard plugin add this to your etherpad configuration (`settings.json`)
 ```json
