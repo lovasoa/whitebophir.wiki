@@ -1,5 +1,6 @@
 This is a collection of screenshots from [/boards/anonymous](https://wbo.openode.io/boards/anonymous)
 
+![image](https://user-images.githubusercontent.com/552629/106382286-d5647a00-63be-11eb-8648-226c5af47639.png)
 ![Capture d’écran de 2019-06-10 23-40-29](https://user-images.githubusercontent.com/552629/59228880-3d0df600-8bd9-11e9-82f9-0f511e457f07.png)
 <img width="1417" alt="image" src="https://user-images.githubusercontent.com/552629/59413006-009bef00-8dbf-11e9-868e-c038a14bfe5c.png">
 <img width="1086" alt="Screenshot 2019-06-20 at 15 11 16" src="https://user-images.githubusercontent.com/552629/59851767-bfcb4980-936d-11e9-877b-192ac862bbbb.png">
