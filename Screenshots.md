@@ -1,4 +1,4 @@
-This is a collection of screenshots from [/boards/anonymous](https://wbo.openode.io/boards/anonymous)
+This is a collection of screenshots from [/boards/anonymous](https://wbo.ophir.dev/boards/anonymous)
 
 
 ![drawing of a woman's face on WBO](https://user-images.githubusercontent.com/552629/106382309-02189180-63bf-11eb-9a12-3eda22c0c650.png)
