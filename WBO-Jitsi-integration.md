@@ -8,7 +8,7 @@ This setup is based on the normal [etherpad integration of Jitsi](https://github
 
 After installing the ep_whiteboard plugin add this to your etherpad configuration (`settings.json`)
 ```json
-    "ep_whiteboard":{
+    "ep_draw":{
         "host": "wbo_host.tld"
     }
 ```
