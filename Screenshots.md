@@ -1,6 +1,6 @@
 This is a collection of screenshots from [/boards/anonymous](https://wbo.ophir.dev/boards/anonymous)
 
-
+![ночь. улица. фонарь. аптека. ](https://user-images.githubusercontent.com/552629/173693612-8f07af73-50bd-4be5-8b70-e5da1d9d72ea.png)
 ![drawing of a woman's face on WBO](https://user-images.githubusercontent.com/552629/106382309-02189180-63bf-11eb-9a12-3eda22c0c650.png)
 ![bust drawn on WBO](https://user-images.githubusercontent.com/552629/106382286-d5647a00-63be-11eb-8648-226c5af47639.png)
 ![js strip on wbo, 24-03-2021](https://user-images.githubusercontent.com/552629/112287998-373db380-8c8d-11eb-8b4b-6dc2b45b9cc6.png)
