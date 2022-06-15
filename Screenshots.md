@@ -1,6 +1,7 @@
 This is a collection of screenshots from [/boards/anonymous](https://wbo.ophir.dev/boards/anonymous)
 
 
+![mysterious woman](https://user-images.githubusercontent.com/552629/173775592-5c769051-332e-4206-8531-554d2381937f.png)
 ![ночь. улица. фонарь. аптека.](https://user-images.githubusercontent.com/552629/173693758-4f9b9b8e-7016-43f7-923e-0e62340a02df.png)
 ![drawing of a woman's face on WBO](https://user-images.githubusercontent.com/552629/106382309-02189180-63bf-11eb-9a12-3eda22c0c650.png)
 ![bust drawn on WBO](https://user-images.githubusercontent.com/552629/106382286-d5647a00-63be-11eb-8648-226c5af47639.png)
