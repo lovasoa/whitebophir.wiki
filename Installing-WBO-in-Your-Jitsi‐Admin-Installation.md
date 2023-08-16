@@ -1,6 +1,6 @@
 ## Installing WBO in Your Jitsi-Admin Installation
 
-If you're looking to integrate WBO (Web Whiteboard Online) into your Jitsi-admin installation, the good news is that all the necessary preparations have already been made. Follow these steps to seamlessly incorporate WBO into your system.
+If you're looking to integrate WBO  into your Jitsi-admin installation, the good news is that all the necessary preparations have already been made. Follow these steps to seamlessly incorporate WBO into your system.
 
 ### Editing Configuration Files
 
