@@ -1,14 +1,10 @@
 WBO is served at the domain root by default. If you want to expose it at a subpath, configure both WBO and your reverse proxy for the public path.
 
-For example, if WBO runs on `localhost` port `5001` and should be exposed at `/wbo`, start WBO with:
-
-```bash
-WBO_BASE_PATH=/wbo npm start
-```
+For example, if WBO runs on `localhost` port `5001` and should be exposed at `/wbo`, start WBO with the environment variable `WBO_BASE_PATH=/wbo`.
 
 The `WBO_BASE_PATH` value is the public path seen by browsers. It keeps generated links and cookies scoped to `/wbo`.
 
-The reverse proxy must strip the public prefix before forwarding requests to WBO. In other words, browsers request `/wbo/...`, but WBO receives `/...`.
+The reverse proxy must strip the public prefix before forwarding requests to WBO. In other words, browsers request `/wbo/...`, but WBO must receive `/...`.
 
 The examples below assume the public path is `/wbo`.
 
