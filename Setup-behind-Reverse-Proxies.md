@@ -34,7 +34,16 @@ ProxyPassReverse /wbo/ http://localhost:5001/
 
 ### Nginx
 
-Add this to your **nginx.conf** in the server block you want to use:
+Add this to your **nginx.conf** inside the `http` block:
+
+```nginx
+map $http_upgrade $connection_upgrade {
+	default upgrade;
+	'' close;
+}
+```
+
+Then add this inside the `server` block:
 
 ```nginx
 location = /wbo {
@@ -51,6 +60,6 @@ location /wbo/ {
 	proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 
 	proxy_set_header Upgrade $http_upgrade;
-	proxy_set_header Connection "upgrade";
+	proxy_set_header Connection $connection_upgrade;
 }
 ```
