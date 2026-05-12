@@ -41,7 +41,7 @@ Create `/etc/nginx/sites-available/wbo`:
 ```nginx
 server {
 	listen 80;
-	server_name _; # Replace _ with your domain if this Nginx serves several sites.
+	server_name example.com; # Replace example.com with your domain if this Nginx serves several sites.
 
 	location = /wbo {
 		return 301 /wbo/;
