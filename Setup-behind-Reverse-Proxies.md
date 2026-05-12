@@ -34,10 +34,11 @@ sudo docker run -d \
 	lovasoa/wbo:latest
 ```
 
+#### nginx config file
+
 Create `/etc/nginx/sites-available/wbo`:
 
-```bash
-sudo tee /etc/nginx/sites-available/wbo >/dev/null <<'EOF'
+```nginx
 server {
 	listen 80;
 	server_name _; # Replace _ with your domain if this Nginx serves several sites.
@@ -69,7 +70,6 @@ server {
 		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 	}
 }
-EOF
 ```
 
 Enable the site and reload Nginx:
