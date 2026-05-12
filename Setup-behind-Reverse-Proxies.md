@@ -81,9 +81,7 @@ sudo nginx -t
 sudo systemctl reload nginx
 ```
 
-Then open `http://YOUR_SERVER/wbo/boards/anonymous`, replacing `YOUR_SERVER` with your server name or IP address.
-
-Nginx does not forward WebSocket `Upgrade` and `Connection` headers automatically, so the `/wbo/socket.io/` section sets them explicitly. The normal `/wbo/` section does not need them.
+Then open `http://example.com/wbo/boards/anonymous`, replacing `YOUR_SERVER` with your server name or IP address.
 
 ### Apache
 
