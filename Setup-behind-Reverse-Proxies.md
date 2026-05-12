@@ -81,7 +81,7 @@ sudo nginx -t
 sudo systemctl reload nginx
 ```
 
-Then open `http://example.com/wbo/boards/anonymous`, replacing `YOUR_SERVER` with your server name or IP address.
+Then open `http://example.com/wbo/boards/anonymous`, replacing `example.com` with your server name or IP address.
 
 ### Apache
 
