@@ -34,32 +34,23 @@ ProxyPassReverse /wbo/ http://localhost:5001/
 
 ### Nginx
 
-**proxy_headers.conf:**
+Add this to your **nginx.conf** in the server block you want to use:
 
-```
-proxy_set_header  X-Real-IP $remote_addr;
-proxy_set_header  X-Forwarded-For $remote_addr;
-proxy_set_header  X-Forwarded-Proto $scheme;
-proxy_set_header  X-Forwarded-Host $http_host;
-proxy_set_header  Host $host;
+```nginx
+location = /wbo {
+	return 301 /wbo/;
+}
 
-proxy_http_version  1.1;
-proxy_set_header    Upgrade $http_upgrade;
-proxy_set_header    Connection $connection_upgrade;
-```
+location /wbo/ {
+	proxy_pass http://localhost:5001/;
+	proxy_http_version 1.1;
 
-Add this to your **nginx.conf** in the server block you want to use.
-```
-        location /wbo {
-                include proxy_headers.conf;
-        
-                rewrite ^/wbo/(.*) /$1 break;
-                proxy_pass      http://localhost:5001/;
-        }
+	proxy_set_header Host $host;
+	proxy_set_header X-Forwarded-Host $host;
+	proxy_set_header X-Forwarded-Proto $scheme;
+	proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 
-        location /wbo/socket.io {
-                include proxy_headers.conf;
-        
-                proxy_pass      http://localhost:5001/socket.io;
-        }
+	proxy_set_header Upgrade $http_upgrade;
+	proxy_set_header Connection "upgrade";
+}
 ```
