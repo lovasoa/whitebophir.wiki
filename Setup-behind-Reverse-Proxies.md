@@ -8,14 +8,9 @@ WBO_BASE_PATH=/wbo npm start
 
 The `WBO_BASE_PATH` value is the public path seen by browsers. It keeps generated links and cookies scoped to `/wbo`.
 
-WBO supports both common proxy styles:
+The reverse proxy must strip the public prefix before forwarding requests to WBO. In other words, browsers request `/wbo/...`, but WBO receives `/...`.
 
-- **Prefix-stripping proxy**: the proxy receives `/wbo/...` and forwards `/...` to WBO.
-- **Non-stripping proxy**: the proxy receives `/wbo/...` and forwards `/wbo/...` to WBO.
-
-Choose one style and keep it consistent. The examples below assume the public path is `/wbo`.
-
-## Prefix-stripping proxy
+The examples below assume the public path is `/wbo`.
 
 ### Apache
 
@@ -70,38 +65,5 @@ Add this to your **nginx.conf** in the server block you want to use.
                 include proxy_headers.conf;
         
                 proxy_pass      http://localhost:5001/socket.io;
-        }
-```
-
-## Non-stripping proxy
-
-In this mode, WBO receives the `/wbo` prefix. This is useful when you want a simpler proxy rule and let WBO handle the configured base path.
-
-### Apache
-
-```apache
-<Proxy http://localhost:5001>
-	Allow from all
-</Proxy>
-RedirectMatch ^/wbo$ /wbo/
-RewriteEngine On
-RewriteCond %{HTTP:Connection} Upgrade [NC]
-RewriteCond %{HTTP:Upgrade} websocket [NC]
-RewriteRule /wbo/(.*) ws://localhost:5001/wbo/$1  [P,L]
-ProxyPass /wbo/ http://localhost:5001/wbo/
-ProxyPassReverse /wbo/ http://localhost:5001/wbo/
-```
-
-### Nginx
-
-```nginx
-        location = /wbo {
-                return 301 /wbo/;
-        }
-
-        location /wbo/ {
-                include proxy_headers.conf;
-
-                proxy_pass      http://localhost:5001;
         }
 ```
