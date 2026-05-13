@@ -85,23 +85,35 @@ Then open `http://example.com/wbo/boards/anonymous`, replacing `example.com` wit
 
 ### Apache
 
-First, you'll need to enable some apache modules:
+First, enable the Apache modules used by the proxy example:
 
 ```bash
-sudo a2enmod rewrite proxy proxy_wstunnel proxy_http
+sudo a2enmod headers proxy proxy_http proxy_wstunnel rewrite
 ```
 
-Then add the following to your Apache configuration, in `/etc/apache2/sites-enabled/yoursite.conf`:
+Then add the following to your Apache site configuration, usually in `/etc/apache2/sites-enabled/yoursite.conf`.
+Put it inside the `<VirtualHost>` that serves your public WBO URL.
 
 ```apache
-<Proxy http://localhost:5001>
-	Allow from all
-</Proxy>
-RedirectMatch ^/wbo$ /wbo/
+ProxyRequests Off
+
+# Apache adds X-Forwarded-For and X-Forwarded-Host for proxied HTTP requests.
+# Keep this explicit because WBO uses these headers behind a proxy.
+ProxyAddHeaders On
+
+# Use "https" when this Apache virtual host serves public HTTPS traffic.
+# Use "http" only for a plain HTTP-only site.
+RequestHeader set X-Forwarded-Proto "https"
+
+RedirectMatch 301 ^/wbo$ /wbo/
+
 RewriteEngine On
 RewriteCond %{HTTP:Connection} Upgrade [NC]
 RewriteCond %{HTTP:Upgrade} websocket [NC]
-RewriteRule /wbo/(.*) ws://localhost:5001/$1  [P,L]
-ProxyPass /wbo/ http://localhost:5001/
-ProxyPassReverse /wbo/ http://localhost:5001/
+RewriteRule ^/wbo/(.*)$ ws://127.0.0.1:5001/$1 [P,L]
+
+ProxyPass /wbo/ http://127.0.0.1:5001/
+ProxyPassReverse /wbo/ http://127.0.0.1:5001/
 ```
+
+The `X-Forwarded-Proto` line is important on HTTPS sites. Without it, WBO may generate `http://` links in HTML metadata and page assets, which browsers can block as mixed content.
