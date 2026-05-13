@@ -5,7 +5,7 @@ This is a collection of screenshots from [/boards/anonymous](https://wbo.ophir.d
 ![ночь. улица. фонарь. аптека.](https://user-images.githubusercontent.com/552629/173693758-4f9b9b8e-7016-43f7-923e-0e62340a02df.png)
 ![WBO drawing](https://user-images.githubusercontent.com/552629/173780491-a903b136-dac3-45f0-aef3-7e44290ac6be.png)
 ![drawing of a woman's face on WBO](https://user-images.githubusercontent.com/552629/106382309-02189180-63bf-11eb-9a12-3eda22c0c650.png)
-<img width="1455" height="856" alt="cartoonish girl face" src="https://github.com/user-attachments/assets/5f65b770-351e-4d2a-a67f-9e98caf6e5da" />
+<img width="725" height="427" alt="cartoonish girl face" src="https://github.com/user-attachments/assets/5f65b770-351e-4d2a-a67f-9e98caf6e5da" />
 ![bust drawn on WBO](https://user-images.githubusercontent.com/552629/106382286-d5647a00-63be-11eb-8648-226c5af47639.png)
 ![js strip on wbo, 24-03-2021](https://user-images.githubusercontent.com/552629/112287998-373db380-8c8d-11eb-8b4b-6dc2b45b9cc6.png)
 ![sumo from WBO's anonymous board on 2019-06-10 23-40-29](https://user-images.githubusercontent.com/552629/59228880-3d0df600-8bd9-11e9-82f9-0f511e457f07.png)
