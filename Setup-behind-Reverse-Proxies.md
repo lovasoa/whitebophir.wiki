@@ -81,7 +81,7 @@ sudo nginx -t
 sudo systemctl reload nginx
 ```
 
-Then open `http://example.com/wbo/boards/anonymous`, replacing `example.com` with your server name or IP address.
+Then open the public URL you configured, replacing `example.com` with your server name or IP address. For example, use `http://example.com/wbo/boards/anonymous` for a plain HTTP site, or `https://example.com/wbo/boards/anonymous` when your proxy serves HTTPS.
 
 ### Apache
 
