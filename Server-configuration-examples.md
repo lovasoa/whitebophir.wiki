@@ -1,5 +1,3 @@
-# Server configuration examples
-
 WBO reads server configuration from environment variables when the server starts. Restart the server after changing these values.
 
 The complete source of truth is [`server/configuration.mjs`](https://github.com/lovasoa/whitebophir/blob/master/server/configuration.mjs). The examples below cover common deployment requests.
